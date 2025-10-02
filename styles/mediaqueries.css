@@ -1,0 +1,384 @@
+@media (min-width: 768px) and (max-width: 1024px){
+    .nav-links{
+      display: none;
+    }
+    .nav-links li a {
+        font-size: 22px;
+    }
+    .menu-bar{
+        display: block;
+    }
+    .search-bar{
+        display: none;
+    }
+    .navbar{
+        height: 10%;
+    }
+    .logo-box{
+        margin-bottom: 10px;
+    }
+     /* Links Container ko chupa do */
+    .navbar-middle {
+        display: none;
+        
+        /* Links ko full screen par laane ke liye settings */
+        position: absolute;
+        top: 90px; /* Navbar ki height se neeche */
+        left: 0;
+        width: 100%;
+        background-color: #d90429; /* Thoda darker red */
+        z-index: 10;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        text-align: center;
+        
+    }
+
+    .navbar-middle .nav-links {
+        display: block; /* Upar 'flex' tha, ab block kar do */
+        width: 100%;
+        padding: 0;
+    }
+    
+    .navbar-middle .nav-links li {
+        margin: 15px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding-bottom: 5px;
+    }
+
+    .navbar-middle .nav-links a {
+        color: white;
+        display: block;
+        padding: 10px;
+    }
+    
+    /* Jab 'active' class lagayenge, tab dikha denge */
+    .navbar-middle.active {
+        display: flex; /* Ya 'block' agar aapki layout mein behtar fit ho */
+    }
+
+    /* Menu Bar icon ko chhote screens par dikha do */
+    .menu-bar {
+        display: block; 
+    }
+    /* Search bar ko chupa do agar zaruri ho */
+    .navbar-right {
+        display: none;
+    }
+    .nav-links li a:hover::after, .nav-links li.active a::after {
+        width: 18%;
+        left: 315px;
+        height: 4px;
+    }
+
+    .hero-section{
+        height: 368px;
+    }
+    .hero-small-text{
+        font-size: 10px;
+    }
+    .hero-main-text{
+        font-size: 36px;
+    }
+    .hero-buttons-container{
+        font-size: 15px;
+    }
+    .hero-text-container{
+        margin-left: -30px;
+    }
+    .hero-btn{
+        padding: 10px 15px;
+    }
+    .info-image{
+        display: none;
+    }
+    .search-form-container{
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: -15px;
+    }
+    .features-container{
+        flex-wrap: wrap;
+    }
+    .stats-container{
+         gap: 10px;
+    }
+    .stats-card h4{
+         font-size: 13px;
+         line-height: 1.2;
+         letter-spacing: 0.5;
+    }
+    .stats-card h3{
+         font-size: 30px;
+    }
+    .events-grid{
+        grid-template-columns: repeat(2, 1fr);
+        width: 650px;
+        margin-left: 10px;
+    }
+    .event-card{
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .cta-content {
+    max-width: 600px;
+    }
+    .subscribe-container{
+        max-width: 650px;
+    }
+    .subscribe-section{
+        padding: 120px 20px;
+    }
+    .contact-container{
+        flex-wrap: wrap; 
+    }
+    .send-message-form {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    .contact-info {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+}
+
+
+@media (min-width: 360px) and (max-width: 740px){
+    .nav-links{
+      display: none;
+    }
+    .menu-bar{
+        display: block;
+    }
+    .search-bar{
+        display: none;
+    }
+    .navbar{
+        height: 8%;
+        padding: 15px 20px;
+    }
+    .logo-text{
+        font-size: 12px;
+        margin-top: 5px;
+    }
+    .logo-box{
+        height: 0px;
+        font-size: 25px;
+    }
+     /* Links Container ko chupa do */
+    .navbar-middle {
+        display: none;
+        
+        /* Links ko full screen par laane ke liye settings */
+        position: absolute;
+        top: 50px; /* Navbar ki height se neeche */
+        left: 0;
+        width: 100%;
+        background-color: #d90429; /* Thoda darker red */
+        z-index: 10;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        text-align: center;
+        
+    }
+
+    .navbar-middle .nav-links {
+        display: block; /* Upar 'flex' tha, ab block kar do */
+        width: 100%;
+        padding: 0;
+    }
+    
+    .navbar-middle .nav-links li {
+        margin: 15px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding-bottom: 5px;
+    }
+
+    .navbar-middle .nav-links a {
+        color: white;
+        display: block;
+        padding: 10px;
+    }
+    
+    /* Jab 'active' class lagayenge, tab dikha denge */
+    .navbar-middle.active {
+        display: flex; /* Ya 'block' agar aapki layout mein behtar fit ho */
+    }
+
+    /* Menu Bar icon ko chhote screens par dikha do */
+    .menu-bar {
+        display: block; 
+    }
+    /* Search bar ko chupa do agar zaruri ho */
+    .navbar-right {
+        display: none;
+    }
+    .nav-links li a:hover::after, .nav-links li.active a::after {
+        width: 18%;
+        left: 148px;
+        height: 4px;
+    }
+
+    .hero-section{
+        margin-top: 59px;
+        height: 173px;
+    }
+    .hero-small-text{
+        font-size: 5px;
+    }
+    .hero-main-text{
+        font-size: 18px;
+        width: 200px;
+        margin-bottom: 0px;
+    }
+    .hero-buttons-container{
+        font-size: 15px;
+    }
+    .hero-text-container{
+        margin-left: -55px;
+        margin-top: 30px;
+    }
+    .hero-btn{
+       font-size: 10px;
+       width: 85px;
+       padding-left: 8px;
+       padding-right: -10px;
+       padding-top: 3px;
+       padding-bottom: 3px;
+    }
+    .btn-buy-now{
+        width: 50px;
+    }
+     .btn-view-courses{
+        width: 75px;
+    }
+    .info-section-container{
+        flex-wrap: wrap;
+    }
+    .search-form-container{
+        flex-wrap: wrap;
+    }
+    .search-form-container input[type="text"]{
+        padding-right: 70px;
+    }
+    .features-container{
+        flex-wrap: wrap;
+    }
+    .stats-header h2{
+        font-size: 15px;
+    }
+     .stats-header p{
+        font-size: 10px;
+        width: 280px;
+    }
+    .stats-header .subtitle{
+        font-size: 10px;
+    }
+    .stats-container{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .stats-container{
+         gap: 5px;
+         row-gap: 50px;
+    }
+    .stats-card h4{
+        font-size: 12px;
+    }
+    .stats-card h3{
+        font-size: 25px;
+    }
+    .stats-section{
+        height: 500px;
+    }
+    .events-grid{
+        grid-template-columns: repeat(1, 1fr);
+        margin-left: -10px;
+    }
+    .event-card{
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 10px;
+        padding-right: 0px;
+    }
+    .event-content p{
+         width: 160px;
+    }
+    .cta-content {
+         max-width: 265px;
+    }
+    .cta-content h2{
+        font-size: 15px;
+    }
+     .cta-content p{
+        font-size: 8px;
+        margin-top: 5px;
+    }
+    .cta-btn{
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .reviews-container{
+        flex-wrap: wrap;
+    }
+    .subscribe-section{
+        height: 150px;
+        padding-bottom: 120px;
+        padding-top: 120px;
+    }
+    .subscribe-container{
+        margin-top: -80px;
+    }
+    .subscribe-container p{
+        width: 280px;
+        line-height: 1.2;
+        margin-left: 15px;
+    }
+    .subscribe-form {
+        flex-direction: column; 
+        margin: 0 auto;
+        border-radius: 5px;
+        box-shadow: none; 
+    }
+    .subscribe-form input[type="email"] {
+        width: 100%;
+        padding: 10px 20px;
+        font-size: 12px;
+        border-radius: 5px 5px 0 0;
+    }
+    .subscribe-form button[type="submit"] {
+        width: 100%;
+        padding: 10px 20px;
+        font-size: 12px;
+        border-radius: 0 0 5px 5px;
+    }
+    .footer-container{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .about-content h1{
+        font-size: 40px;
+    }
+    #courses-list h1{
+         font-size: 35px;
+    }
+    #our-teacher h1{
+         font-size: 35px;
+    }
+     .contact-container{
+        flex-wrap: wrap; 
+    }
+     .send-message-form {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    .contact-info {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    .input-group{
+        flex-wrap: wrap;
+    }
+}
+
